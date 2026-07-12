@@ -1,0 +1,79 @@
+[
+  {
+    "id": "tmh-mumbai",
+    "name": "Tata Memorial Hospital",
+    "country": "India",
+    "city": "Mumbai",
+    "type": "Public comprehensive cancer centre",
+    "capabilities": [
+      "breast surgery",
+      "medical oncology",
+      "radiation oncology",
+      "pathology review",
+      "breast imaging",
+      "multidisciplinary tumour board",
+      "international patient support"
+    ],
+    "verification_status": "Verified from official institutional pages",
+    "last_verified": "2026-07-12",
+    "source_url": "https://tmc.gov.in/tmh/",
+    "source_note": "Official Tata Memorial Centre pages describe comprehensive cancer care and breast oncology services. Patients must confirm current referral and international-patient procedures directly."
+  },
+  {
+    "id": "apollo-chennai",
+    "name": "Apollo Cancer Centre, Chennai",
+    "country": "India",
+    "city": "Chennai",
+    "type": "Private comprehensive cancer centre",
+    "capabilities": [
+      "breast surgery",
+      "medical oncology",
+      "radiation oncology",
+      "pathology review",
+      "breast imaging",
+      "multidisciplinary tumour board",
+      "international patient support"
+    ],
+    "verification_status": "Verified from official hospital pages",
+    "last_verified": "2026-07-12",
+    "source_url": "https://www.apollohospitals.com/departments/cancer/hospitals/chennai",
+    "source_note": "Official Apollo pages describe advanced tertiary oncology and breast-cancer services. Confirm exact services, appointments, and costs directly."
+  },
+  {
+    "id": "evercare-dhaka",
+    "name": "Evercare Hospital Dhaka Cancer Care Centre",
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "type": "Private comprehensive hospital cancer centre",
+    "capabilities": [
+      "breast surgery",
+      "medical oncology",
+      "radiation oncology",
+      "pathology review",
+      "breast imaging",
+      "palliative care"
+    ],
+    "verification_status": "Verified from official hospital page",
+    "last_verified": "2026-07-12",
+    "source_url": "https://www.evercarebd.com/en/dhaka/specialities/cancer-care-center",
+    "source_note": "Official Evercare page lists surgical, medical and radiation oncology, diagnostics and supportive services. Confirm breast-specific pathway directly."
+  },
+  {
+    "id": "evercare-chattogram",
+    "name": "Evercare Hospital Chattogram Cancer Care Centre",
+    "country": "Bangladesh",
+    "city": "Chattogram",
+    "type": "Private hospital cancer centre",
+    "capabilities": [
+      "medical oncology",
+      "radiation oncology",
+      "breast imaging",
+      "breast clinic",
+      "palliative care"
+    ],
+    "verification_status": "Verified from official hospital page",
+    "last_verified": "2026-07-12",
+    "source_url": "https://www.evercarebd.com/en/chattogram/specialities/cancer-care-center",
+    "source_note": "Official Evercare Chattogram pages list breast cancer and a breast clinic. Confirm current surgical and pathology-review availability directly."
+  }
+]
